@@ -1,0 +1,15 @@
+# Google Drive sync files
+.tmp.driveupload/
+.tmp.drivedownload/
+desktop.ini
+*.gdoc
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.~*
+
+# Datasets (download them, see README)
+MovieRecs/ml-32m/
+MovieRecs/ml-latest-small/
