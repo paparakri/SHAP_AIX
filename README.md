@@ -29,12 +29,23 @@ This repository explores how to explain machine-learning models with SHAP (SHapl
 
 ## Running the code
 
-Install the libraries the projects use:
+**You don't need to run anything to see the results.** The notebooks are saved with their outputs, so GitHub shows every plot and result directly.
+
+**Locally:**
 
 ```bash
-pip install shap pandas numpy scikit-learn xgboost lightgbm matplotlib seaborn transformers datasets torch tensorflow effector ucimlrepo
+git clone https://github.com/paparakri/SHAP_AIX
+cd SHAP_AIX
+pip install shap pandas numpy scipy scikit-learn xgboost lightgbm statsmodels matplotlib seaborn plotly networkx lime transformers datasets torch tensorflow effector ucimlrepo
 ```
 
-Then open a project folder and run its script or notebook.
+Then open a project folder and run its script or notebook **from inside that folder**, since some of them load files next to them (for example `Iris.csv` or `CustomTreeSHAP.py`). Most projects download their datasets automatically.
+
+**In Google Colab:** run these two lines in a cell first, then run the notebook as usual:
+
+```python
+!git clone https://github.com/paparakri/SHAP_AIX
+%cd SHAP_AIX/customSHAP   # replace with the project folder you want
+```
 
 **MovieLens data.** `MovieRecs` needs the MovieLens datasets, which are not stored in this repository. Download [`ml-latest-small`](https://grouplens.org/datasets/movielens/latest/) (and `ml-32m` for the full version) from GroupLens and unzip them into `MovieRecs/`.
